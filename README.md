@@ -1,14 +1,20 @@
-# My Voice AI
+# Voice Studio
 
-A simple personal voiceover studio that embeds the community-hosted F5-TTS demo.
+A lightweight personal voiceover workspace.
+
+## Current prototype
+- Responsive voiceover dashboard.
+- Upload an audio reference or record a sample in the browser.
+- Preview scripts using speech voices installed on the current device.
+- Adjust preview speed and choose an available system voice.
+
+## Important: cloning is not enabled yet
+The browser preview uses the device's built-in speech synthesis. It does **not** clone the uploaded voice sample. The sample stays in the current browser page and is not sent to a server.
+
+To enable real voice cloning and generated audio, connect a voice AI provider through a server-side API route, configure its API key as a server environment variable, and add secure sample storage. Never put provider API keys in browser JavaScript or commit them to GitHub.
 
 ## Run locally
-Open `index.html` in a browser, or serve this folder with any static web server.
+Open `index.html` in a browser, or serve this folder with any static web server. Microphone recording requires a secure context (localhost or HTTPS).
 
-## Deploy
-This is a static site. It can be hosted with GitHub Pages or Vercel.
-
-## Voice generation
-The studio embeds [mrfakename/E2-F5-TTS](https://huggingface.co/spaces/mrfakename/E2-F5-TTS). The community demo may have queues, quotas, downtime, or change its interface. Audio is sent to that external service. Use only recordings of your own voice or voices you have permission to use.
-
-This first version does not store recordings or generated audio on this website.
+## Responsible use
+Only clone or synthesize voices you own or have explicit permission to use.
